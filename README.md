@@ -1,16 +1,46 @@
-# React + Vite
+# 📚 Book Vibe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple React project where users can explore books, view details, and manage their reading list.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Live Site
 
-## React Compiler
+👉 https://bk-vibe-react.netlify.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🔹 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Show all books from JSON data
+* View book details
+* Add to Read List
+* Add to Wishlist
+* Sort books (rating, pages, year)
+* Show chart (Pages to Read)
+* Toast message on actions
+
+---
+
+## 🔹 Tech Used
+
+* React (Vite)
+* React Router
+* Context API
+* Tailwind CSS
+* LocalStorage
+
+---
+
+## 🔹 How it works
+
+* Data comes from `booksData.json`
+* Books are shown on homepage
+* Click → go to details page
+* From details page:
+
+  * Add to Read List
+  * Add to Wishlist
+* Read List saved in localStorage
+* Listed Books page shows saved data
+* Pages to Read page shows chart
